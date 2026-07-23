@@ -7,7 +7,7 @@ import type { GalleryItem } from '../components/widgets/GalleryLightbox';
 const galleryData: GalleryItem[] = [
   {
     id: '1',
-    title: 'Figure Care Aerobics Heavy Resistance Station',
+    title: 'My Fitness Zone Heavy Resistance Station',
     category: 'Equipment',
     url: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80',
   },
@@ -94,14 +94,14 @@ export const GalleryPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#D946EF]/10 border border-[#D946EF]/30 text-xs font-bold uppercase tracking-widest text-[#D946EF]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#00D2FF]/10 border border-[#00D2FF]/30 text-xs font-bold uppercase tracking-widest text-[#00D2FF]">
           VISUAL EXPERIENCE
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          STUDIO <span className="text-[#D946EF]">GALLERY</span>
+          STUDIO <span className="text-[#00D2FF]">GALLERY</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Explore Figure Care Aerobics's state-of-the-art facility, high-end bio-mechanical equipment, workout atmosphere, and member events.
+          Explore My Fitness Zone's state-of-the-art facility, high-end bio-mechanical equipment, workout atmosphere, and member events.
         </p>
 
         {/* Category Filters */}
@@ -112,7 +112,7 @@ export const GalleryPage: React.FC = () => {
               onClick={() => setActiveCategory(cat)}
               className={`px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all border ${
                 activeCategory === cat
-                  ? 'bg-[#D946EF] text-black border-[#D946EF] shadow-[0_0_15px_rgba(217, 70, 239,0.3)]'
+                  ? 'bg-[#00D2FF] text-black border-[#00D2FF] shadow-[0_0_15px_rgba(0, 210, 255,0.3)]'
                   : 'bg-zinc-900/80 text-zinc-400 border-zinc-800 hover:text-white'
               }`}
             >
@@ -152,13 +152,13 @@ export const GalleryPage: React.FC = () => {
 
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
                 <div>
-                  <h3 className="font-bold font-heading text-base leading-tight group-hover:text-[#D946EF] transition-colors">
+                  <h3 className="font-bold font-heading text-base leading-tight group-hover:text-[#00D2FF] transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-[11px] text-zinc-400">Click to expand</p>
                 </div>
 
-                <div className="w-9 h-9 rounded-full bg-[#D946EF] text-black flex items-center justify-center shadow-lg transform translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+                <div className="w-9 h-9 rounded-full bg-[#00D2FF] text-black flex items-center justify-center shadow-lg transform translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
                   <Maximize2 className="w-4 h-4 stroke-[3]" />
                 </div>
               </div>

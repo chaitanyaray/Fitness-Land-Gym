@@ -19,9 +19,9 @@ export const BmiCalculator: React.FC = () => {
   };
 
   const getBmiCategory = (val: number) => {
-    if (val < 18.5) return { label: 'Underweight', color: 'text-cyan-400', badge: 'bg-cyan-500/20 border-cyan-500/40', text: 'Focus on Lean Muscle Gain & Strength Training at Figure Care Aerobics.' };
-    if (val <= 24.9) return { label: 'Optimal / Healthy Weight', color: 'text-[#D946EF]', badge: 'bg-[#D946EF]/20 border-[#D946EF]/40', text: 'You are in prime shape! Enhance conditioning with CrossFit & HIIT.' };
-    if (val <= 29.9) return { label: 'Overweight', color: 'text-amber-400', badge: 'bg-amber-500/20 border-amber-500/40', text: 'Ideal candidate for Figure Care Aerobics Rapid Fat Loss & Body Transformation Program.' };
+    if (val < 18.5) return { label: 'Underweight', color: 'text-cyan-400', badge: 'bg-cyan-500/20 border-cyan-500/40', text: 'Focus on Lean Muscle Gain & Strength Training at My Fitness Zone.' };
+    if (val <= 24.9) return { label: 'Optimal / Healthy Weight', color: 'text-[#00D2FF]', badge: 'bg-[#00D2FF]/20 border-[#00D2FF]/40', text: 'You are in prime shape! Enhance conditioning with CrossFit & HIIT.' };
+    if (val <= 29.9) return { label: 'Overweight', color: 'text-amber-400', badge: 'bg-amber-500/20 border-amber-500/40', text: 'Ideal candidate for My Fitness Zone Rapid Fat Loss & Body Transformation Program.' };
     return { label: 'Obese', color: 'text-rose-500', badge: 'bg-rose-500/20 border-rose-500/40', text: 'Start your personalized 1-on-1 Transformation journey with certified trainers.' };
   };
 
@@ -30,24 +30,24 @@ export const BmiCalculator: React.FC = () => {
   return (
     <div className="w-full glass-card rounded-3xl p-6 md:p-10 border border-white/10 relative overflow-hidden shadow-2xl">
       {/* Background Gradient Accents */}
-      <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#D946EF]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#00D2FF]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         
         {/* Left Form Column */}
         <div className="lg:col-span-7 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-semibold text-[#D946EF] uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-semibold text-[#00D2FF] uppercase tracking-wider">
             <Calculator className="w-3.5 h-3.5" />
             <span>Interactive Health Tool</span>
           </div>
 
           <div>
             <h2 className="text-3xl md:text-4xl font-black font-heading uppercase text-white tracking-tight">
-              CALCULATE YOUR <span className="text-[#D946EF]">BMI SCORE</span>
+              CALCULATE YOUR <span className="text-[#00D2FF]">BMI SCORE</span>
             </h2>
             <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-              Find out your Body Mass Index score instantly and get custom recommendation tailored for your fitness target at Figure Care Aerobics.
+              Find out your Body Mass Index score instantly and get custom recommendation tailored for your fitness target at My Fitness Zone.
             </p>
           </div>
 
@@ -59,7 +59,7 @@ export const BmiCalculator: React.FC = () => {
                 onClick={() => setGender('male')}
                 className={`flex-1 py-3 rounded-xl font-bold text-xs uppercase tracking-wider border transition-all ${
                   gender === 'male'
-                    ? 'bg-[#D946EF] text-black border-[#D946EF] shadow-[0_0_15px_rgba(217, 70, 239,0.3)]'
+                    ? 'bg-[#00D2FF] text-black border-[#00D2FF] shadow-[0_0_15px_rgba(0, 210, 255,0.3)]'
                     : 'bg-zinc-900 text-zinc-400 border-zinc-800 hover:text-white'
                 }`}
               >
@@ -70,7 +70,7 @@ export const BmiCalculator: React.FC = () => {
                 onClick={() => setGender('female')}
                 className={`flex-1 py-3 rounded-xl font-bold text-xs uppercase tracking-wider border transition-all ${
                   gender === 'female'
-                    ? 'bg-[#D946EF] text-black border-[#D946EF] shadow-[0_0_15px_rgba(217, 70, 239,0.3)]'
+                    ? 'bg-[#00D2FF] text-black border-[#00D2FF] shadow-[0_0_15px_rgba(0, 210, 255,0.3)]'
                     : 'bg-zinc-900 text-zinc-400 border-zinc-800 hover:text-white'
                 }`}
               >
@@ -86,7 +86,7 @@ export const BmiCalculator: React.FC = () => {
                   <label className="text-xs font-bold uppercase tracking-wider text-zinc-300">
                     Height (cm)
                   </label>
-                  <span className="text-xl font-extrabold text-[#D946EF] font-heading">
+                  <span className="text-xl font-extrabold text-[#00D2FF] font-heading">
                     {height} <span className="text-xs text-zinc-400 font-normal">cm</span>
                   </span>
                 </div>
@@ -96,7 +96,7 @@ export const BmiCalculator: React.FC = () => {
                   max="220"
                   value={height}
                   onChange={(e) => setHeight(Number(e.target.value))}
-                  className="w-full accent-[#D946EF] bg-zinc-800 h-2 rounded-lg cursor-pointer"
+                  className="w-full accent-[#00D2FF] bg-zinc-800 h-2 rounded-lg cursor-pointer"
                 />
               </div>
 
@@ -106,7 +106,7 @@ export const BmiCalculator: React.FC = () => {
                   <label className="text-xs font-bold uppercase tracking-wider text-zinc-300">
                     Weight (kg)
                   </label>
-                  <span className="text-xl font-extrabold text-[#D946EF] font-heading">
+                  <span className="text-xl font-extrabold text-[#00D2FF] font-heading">
                     {weight} <span className="text-xs text-zinc-400 font-normal">kg</span>
                   </span>
                 </div>
@@ -116,7 +116,7 @@ export const BmiCalculator: React.FC = () => {
                   max="160"
                   value={weight}
                   onChange={(e) => setWeight(Number(e.target.value))}
-                  className="w-full accent-[#D946EF] bg-zinc-800 h-2 rounded-lg cursor-pointer"
+                  className="w-full accent-[#00D2FF] bg-zinc-800 h-2 rounded-lg cursor-pointer"
                 />
               </div>
 
@@ -147,7 +147,7 @@ export const BmiCalculator: React.FC = () => {
 
             <button
               type="submit"
-              className="w-full py-4 rounded-2xl bg-[#D946EF] hover:bg-[#E879F9] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(217, 70, 239,0.35)] transition-all transform hover:-translate-y-0.5"
+              className="w-full py-4 rounded-2xl bg-[#00D2FF] hover:bg-[#80EAFF] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(0, 210, 255,0.35)] transition-all transform hover:-translate-y-0.5"
             >
               <Zap className="w-5 h-5 fill-current" />
               <span>CALCULATE NOW</span>
@@ -165,7 +165,7 @@ export const BmiCalculator: React.FC = () => {
               className="space-y-6 my-auto"
             >
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-zinc-900 border border-zinc-800 text-zinc-300">
-                <Activity className="w-3.5 h-3.5 text-[#D946EF]" />
+                <Activity className="w-3.5 h-3.5 text-[#00D2FF]" />
                 <span>Your Result</span>
               </div>
 
@@ -191,12 +191,12 @@ export const BmiCalculator: React.FC = () => {
               )}
 
               <a
-                href="https://wa.me/9108463931958?text=Hi%20Figure Care Aerobics%20Gym,%20my%20calculated%20BMI%20is%20"
+                href="https://wa.me/9106303108386?text=Hi%20My Fitness Zone%20Gym,%20my%20calculated%20BMI%20is%20"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 text-xs font-bold text-[#D946EF] hover:underline uppercase tracking-wider"
+                className="inline-flex items-center gap-2 text-xs font-bold text-[#00D2FF] hover:underline uppercase tracking-wider"
               >
-                <span>Consult Figure Care Aerobics Coach on WhatsApp</span>
+                <span>Consult My Fitness Zone Coach on WhatsApp</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </motion.div>
@@ -217,7 +217,7 @@ export const BmiCalculator: React.FC = () => {
           {/* Meter Legend */}
           <div className="grid grid-cols-4 gap-1 text-[10px] uppercase font-bold text-zinc-400 pt-4 border-t border-zinc-900">
             <span className="text-cyan-400">&lt;18.5 Under</span>
-            <span className="text-[#D946EF]">18.5-24.9 Normal</span>
+            <span className="text-[#00D2FF]">18.5-24.9 Normal</span>
             <span className="text-amber-400">25-29.9 Over</span>
             <span className="text-rose-500">30+ Obese</span>
           </div>

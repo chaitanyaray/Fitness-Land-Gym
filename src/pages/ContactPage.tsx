@@ -21,7 +21,7 @@ export const ContactPage: React.FC = () => {
     confetti({
       particleCount: 80,
       spread: 60,
-      colors: ['#D946EF', '#FFFFFF', '#D946EF'],
+      colors: ['#00D2FF', '#FFFFFF', '#00D2FF'],
     });
   };
 
@@ -30,14 +30,14 @@ export const ContactPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#D946EF]/10 border border-[#D946EF]/30 text-xs font-bold uppercase tracking-widest text-[#D946EF]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#00D2FF]/10 border border-[#00D2FF]/30 text-xs font-bold uppercase tracking-widest text-[#00D2FF]">
           GET IN TOUCH
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          CONTACT <span className="text-[#D946EF]">Figure Care Aerobics</span>
+          CONTACT <span className="text-[#00D2FF]">My Fitness Zone</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Have questions about memberships, personal training, or facilities? Connect with our team in 7-1-403/4, Balkampet Rd, Srinivasa Nagar, Ameerpet, Hyderabad, Telangana today.
+          Have questions about memberships, personal training, or facilities? Connect with our team in 141, 6-3-1216, G5, Kundan Bagh Rd, Methodist Colony, Begumpet, Hyderabad, Telangana today.
         </p>
       </section>
 
@@ -49,7 +49,7 @@ export const ContactPage: React.FC = () => {
           <div className="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 space-y-6">
             <div>
               <h2 className="text-2xl sm:text-3xl font-black font-heading uppercase text-white">
-                SEND US A <span className="text-[#D946EF]">DIRECT MESSAGE</span>
+                SEND US A <span className="text-[#00D2FF]">DIRECT MESSAGE</span>
               </h2>
               <p className="text-xs text-zinc-400 mt-1">We respond within 15 minutes during operating hours.</p>
             </div>
@@ -67,7 +67,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="Rahul Varma"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#D946EF]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#00D2FF]"
                     />
                   </div>
 
@@ -84,7 +84,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="10-digit mobile number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '').slice(0, 10) })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#D946EF]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#00D2FF]"
                     />
                   </div>
                 </div>
@@ -100,7 +100,7 @@ export const ContactPage: React.FC = () => {
                       placeholder="rahul@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#D946EF]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#00D2FF]"
                     />
                   </div>
 
@@ -111,7 +111,7 @@ export const ContactPage: React.FC = () => {
                     <select
                       value={formData.service}
                       onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-xs font-semibold focus:outline-none focus:border-[#D946EF]"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-xs font-semibold focus:outline-none focus:border-[#00D2FF]"
                     >
                       <option value="Membership Inquiry">Membership Inquiry</option>
                       <option value="Personal Coaching Pass">Personal Coaching Pass</option>
@@ -130,13 +130,13 @@ export const ContactPage: React.FC = () => {
                     placeholder="Tell us about your fitness targets..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#D946EF] resize-none"
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white text-sm focus:outline-none focus:border-[#00D2FF] resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 rounded-xl bg-[#D946EF] hover:bg-[#E879F9] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(217, 70, 239,0.3)] transition-all"
+                  className="w-full py-4 rounded-xl bg-[#00D2FF] hover:bg-[#80EAFF] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(0, 210, 255,0.3)] transition-all"
                 >
                   <Send className="w-4 h-4 fill-current" />
                   <span>SUBMIT INQUIRY</span>
@@ -144,12 +144,12 @@ export const ContactPage: React.FC = () => {
               </form>
             ) : (
               <div className="py-12 text-center space-y-4">
-                <div className="w-16 h-16 rounded-full bg-[#D946EF]/20 border border-[#D946EF] flex items-center justify-center mx-auto text-[#D946EF]">
+                <div className="w-16 h-16 rounded-full bg-[#00D2FF]/20 border border-[#00D2FF] flex items-center justify-center mx-auto text-[#00D2FF]">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
                 <h3 className="text-2xl font-black font-heading uppercase text-white">MESSAGE RECEIVED</h3>
                 <p className="text-xs text-zinc-400 max-w-sm mx-auto leading-relaxed">
-                  Thank you, <strong className="text-white">{formData.name}</strong>. Our front desk will contact you via phone/WhatsApp at <strong className="text-[#D946EF]">{formData.phone}</strong> shortly.
+                  Thank you, <strong className="text-white">{formData.name}</strong>. Our front desk will contact you via phone/WhatsApp at <strong className="text-[#00D2FF]">{formData.phone}</strong> shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -167,34 +167,34 @@ export const ContactPage: React.FC = () => {
             {/* Location Card */}
             <div className="glass-card p-6 rounded-3xl border border-white/10 space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#D946EF]/10 border border-[#D946EF]/30 text-[#D946EF] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#00D2FF]/10 border border-[#00D2FF]/30 text-[#00D2FF] flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="text-white font-bold font-heading uppercase text-sm">STUDIO LOCATION</h3>
-                  <p className="text-xs text-zinc-400">Visit us in Ameerpet</p>
+                  <p className="text-xs text-zinc-400">Visit us in Begumpet</p>
                 </div>
               </div>
               <p className="text-xs text-zinc-300 leading-relaxed font-medium pl-1">
-                4rth floor, Figure Care Aerobics, Balkampet Rd, beside THE JUICE BAR, above Dental hospital, Ameerpet, Vennala Gadda, Jeedimetla, Hyderabad, Telangana 500016
+                4rth floor, My Fitness Zone, Kundan Bagh Rd, beside THE JUICE BAR, above Dental hospital, Begumpet, Vennala Gadda, Jeedimetla, Hyderabad, Telangana 500016
               </p>
             </div>
 
             {/* Direct Phone, WhatsApp & Email */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <a
-                href="tel:08463931958"
-                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#D946EF]/50 transition-all group text-center flex flex-col items-center justify-center"
+                href="tel:06303108386"
+                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#00D2FF]/50 transition-all group text-center flex flex-col items-center justify-center"
               >
-                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#D946EF] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#00D2FF] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
                   <Phone className="w-4 h-4" />
                 </div>
                 <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">Call Desk</span>
-                <span className="text-sm font-black text-white font-heading">08463931958</span>
+                <span className="text-sm font-black text-white font-heading">06303108386</span>
               </a>
 
               <a
-                href="https://wa.me/9108463931958"
+                href="https://wa.me/9106303108386"
                 target="_blank"
                 rel="noreferrer"
                 className="glass-card p-5 rounded-2xl border border-white/10 hover:border-emerald-500/50 transition-all group text-center flex flex-col items-center justify-center"
@@ -203,31 +203,31 @@ export const ContactPage: React.FC = () => {
                   <MessageSquare className="w-4 h-4" />
                 </div>
                 <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">WhatsApp Chat</span>
-                <span className="text-sm font-black text-white font-heading">08463931958</span>
+                <span className="text-sm font-black text-white font-heading">06303108386</span>
               </a>
 
               <a
-                href="mailto:figurecareaerobics@gmail.com"
-                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#D946EF]/50 transition-all group text-center flex flex-col items-center justify-center w-full overflow-hidden"
+                href="mailto:myfitnesszone@gmail.com"
+                className="glass-card p-5 rounded-2xl border border-white/10 hover:border-[#00D2FF]/50 transition-all group text-center flex flex-col items-center justify-center w-full overflow-hidden"
               >
-                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#D946EF] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 text-[#00D2FF] flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
                   <Mail className="w-4 h-4" />
                 </div>
                 <span className="text-[10px] text-zinc-400 uppercase font-bold block text-center">Email Desk</span>
-                <span className="text-xs font-black text-white font-heading truncate w-full text-center block">figurecareaerobics@gmail.com</span>
+                <span className="text-xs font-black text-white font-heading truncate w-full text-center block">myfitnesszone@gmail.com</span>
               </a>
             </div>
 
             {/* Operating Hours */}
             <div className="glass-card p-6 rounded-3xl border border-white/10 space-y-3">
               <div className="flex items-center gap-3">
-                <Clock className="w-5 h-5 text-[#D946EF]" />
+                <Clock className="w-5 h-5 text-[#00D2FF]" />
                 <h3 className="text-white font-bold font-heading uppercase text-sm">BUSINESS HOURS</h3>
               </div>
               <div className="space-y-2 text-xs text-zinc-300 pt-2 border-t border-zinc-800">
                 <div className="flex justify-between">
                   <span>Monday - Saturday</span>
-                  <span className="text-[#D946EF] font-bold">5:00 AM - 11:00 AM & 5:00 PM - 10:00 PM</span>
+                  <span className="text-[#00D2FF] font-bold">6:00 AM - 10:00 AM & 4:00 PM - 9:00 PM</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Sunday</span>
@@ -245,8 +245,8 @@ export const ContactPage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl overflow-hidden border border-white/10 shadow-2xl h-96 relative">
           <iframe
-            title="Figure Care Aerobics Google Map Location"
-            src="https://maps.google.com/maps?q=Figure Care Aerobics%20Gym,%20Ashok%20Nagar,%20Ameerpet,%20Telangana%20500016&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="My Fitness Zone Google Map Location"
+            src="https://maps.google.com/maps?q=My Fitness Zone%20Gym,%20Ashok%20Nagar,%20Begumpet,%20Telangana%20500016&t=&z=15&ie=UTF8&iwloc=&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) contrast(120%)' }}
