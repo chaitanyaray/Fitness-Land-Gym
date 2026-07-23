@@ -5,25 +5,25 @@ import { Link } from 'react-router-dom';
 export const PrivacyPolicyPage: React.FC = () => {
   return (
     <div className="pt-28 pb-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold text-[#FF5E3A] uppercase tracking-wider">
+      <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold text-[#D946EF] uppercase tracking-wider">
         <ArrowLeft className="w-4 h-4" />
         <span>Back To Home</span>
       </Link>
 
       <div className="space-y-3">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-[#FF5E3A] text-xs font-semibold uppercase">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-[#D946EF] text-xs font-semibold uppercase">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>LEGAL DOCUMENTATION</span>
         </div>
         <h1 className="text-4xl font-black font-heading uppercase text-white">PRIVACY POLICY</h1>
-        <p className="text-xs text-zinc-500">Last updated: January 2026 • Iron Paradise GYM, Telangana</p>
+        <p className="text-xs text-zinc-500">Last updated: January 2026 • Figure Care Aerobics, Telangana</p>
       </div>
 
       <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-6 text-sm text-zinc-300 leading-relaxed">
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-white uppercase font-heading">1. Information Collection</h2>
           <p>
-            Iron Paradise GYM collects personal information provided by members during registration, free trial bookings, and inquiry submissions. This includes your name, phone number, email address, physical address, and basic health metrics provided during BMI calculations or trainer assessments.
+            Figure Care Aerobics collects personal information provided by members during registration, free trial bookings, and inquiry submissions. This includes your name, phone number, email address, physical address, and basic health metrics provided during BMI calculations or trainer assessments.
           </p>
         </section>
 
@@ -37,14 +37,14 @@ export const PrivacyPolicyPage: React.FC = () => {
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-white uppercase font-heading">3. Data Security & Rights</h2>
           <p>
-            We implement industry-standard administrative and technical safeguards to protect your personal data. Members may request updates or deletion of their contact information at any time by contacting our front desk at 08328211152.
+            We implement industry-standard administrative and technical safeguards to protect your personal data. Members may request updates or deletion of their contact information at any time by contacting our front desk at 08463931958.
           </p>
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-bold text-white uppercase font-heading">4. Contacting Iron Paradise GYM</h2>
+          <h2 className="text-lg font-bold text-white uppercase font-heading">4. Contacting Figure Care Aerobics</h2>
           <p>
-            If you have questions regarding this Privacy Policy, please visit us at 4rth floor, iron paradise gym, Suchitra Rd, beside THE JUICE BAR, above Dental hospital, Suchitra, Vennala Gadda, Jeedimetla, Hyderabad, Telangana 500067, or call +91 08328211152.
+            If you have questions regarding this Privacy Policy, please visit us at 4rth floor, Figure Care Aerobics, Balkampet Rd, beside THE JUICE BAR, above Dental hospital, Ameerpet, Vennala Gadda, Jeedimetla, Hyderabad, Telangana 500016, or call +91 08463931958.
           </p>
         </section>
       </div>

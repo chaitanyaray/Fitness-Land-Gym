@@ -21,7 +21,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Lost 14 kg & Built Muscle',
     duration: '4 Months',
-    quote: 'Iron Paradise GYM transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.',
+    quote: 'Figure Care Aerobics transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.',
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -31,7 +31,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Dropped 8% Body Fat',
     duration: '3 Months',
-    quote: 'As a woman, finding a high-end gym in Suchitra, Jeedimetla with knowledgeable trainers and safe hygienic facilities was crucial. Iron Paradise GYM exceeded all my expectations!',
+    quote: 'As a woman, finding a high-end gym in Ameerpet with knowledgeable trainers and safe hygienic facilities was crucial. Figure Care Aerobics exceeded all my expectations!',
     image: 'https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -51,7 +51,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Improved Stamina & Posture',
     duration: '5 Months',
-    quote: 'With long hospital hours, the flexible timings (5:30 AM - 9:30 PM) allow me to never miss a session. Highly recommended for busy professionals!',
+    quote: 'With long hospital hours, the flexible timings (5:00 AM - 11:00 AM & 5:00 PM - 10:00 PM) allow me to never miss a session. Highly recommended for busy professionals!',
     image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
   },
 ];
@@ -73,14 +73,14 @@ export const TestimonialsPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#FF5E3A]/10 border border-[#FF5E3A]/30 text-xs font-bold uppercase tracking-widest text-[#FF5E3A]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#D946EF]/10 border border-[#D946EF]/30 text-xs font-bold uppercase tracking-widest text-[#D946EF]">
           PROVEN RESULTS
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          MEMBER <span className="text-[#FF5E3A]">SUCCESS STORIES</span>
+          MEMBER <span className="text-[#D946EF]">SUCCESS STORIES</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Real stories, real body transformations, and real feedback from our community members at Iron Paradise GYM, 4rth floor, Suchitra Rd, beside THE JUICE BAR, above Dental hospital, Suchitra, Vennala Gadda, Jeedimetla, Hyderabad, Telangana.
+          Real stories, real body transformations, and real feedback from our community members at Figure Care Aerobics, 7-1-403/4, Balkampet Rd, Srinivasa Nagar, Ameerpet, Hyderabad, Telangana.
         </p>
       </section>
 
@@ -100,21 +100,21 @@ export const TestimonialsPage: React.FC = () => {
             >
               {/* Member Image */}
               <div className="md:col-span-5 relative">
-                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#FF5E3A] shadow-[0_0_25px_rgba(255, 94, 58,0.3)]">
+                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#D946EF] shadow-[0_0_25px_rgba(217, 70, 239,0.3)]">
                   <img
                     src={current.image}
                     alt={current.name}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#FF5E3A] text-[#FF5E3A] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
+                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#D946EF] text-[#D946EF] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
                   {current.result}
                 </span>
               </div>
 
               {/* Member Content */}
               <div className="md:col-span-7 space-y-4 text-center md:text-left">
-                <div className="flex items-center justify-center md:justify-start gap-1 text-[#FF5E3A]">
+                <div className="flex items-center justify-center md:justify-start gap-1 text-[#D946EF]">
                   {[...Array(current.rating)].map((_, i) => (
                     <Star key={i} className="w-5 h-5 fill-current" />
                   ))}
@@ -142,7 +142,7 @@ export const TestimonialsPage: React.FC = () => {
                   key={i}
                   onClick={() => setActiveIndex(i)}
                   className={`w-3 h-3 rounded-full transition-all ${
-                    activeIndex === i ? 'bg-[#FF5E3A] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
+                    activeIndex === i ? 'bg-[#D946EF] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
                   }`}
                   aria-label={`Slide ${i + 1}`}
                 />
@@ -176,19 +176,19 @@ export const TestimonialsPage: React.FC = () => {
           {testimonialsData.map((t) => (
             <div key={t.id} className="glass-card p-6 rounded-2xl border border-white/10 space-y-4">
               <div className="flex items-center gap-4">
-                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#FF5E3A]" />
+                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#D946EF]" />
                 <div>
                   <h4 className="text-white font-bold font-heading text-sm">{t.name}</h4>
                   <p className="text-xs text-zinc-400">{t.role}</p>
                 </div>
-                <div className="ml-auto flex text-[#FF5E3A]">
+                <div className="ml-auto flex text-[#D946EF]">
                   {[...Array(t.rating)].map((_, i) => (
                     <Star key={i} className="w-3.5 h-3.5 fill-current" />
                   ))}
                 </div>
               </div>
               <p className="text-xs text-zinc-300 italic">"{t.quote}"</p>
-              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#FF5E3A] text-[10px] font-bold uppercase">
+              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#D946EF] text-[10px] font-bold uppercase">
                 Result: {t.result}
               </div>
             </div>
