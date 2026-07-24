@@ -51,11 +51,11 @@ export const TrainersPage: React.FC<TrainersPageProps> = ({ onOpenJoinModal }) =
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#00D2FF]/10 border border-[#00D2FF]/30 text-xs font-bold uppercase tracking-widest text-[#00D2FF]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-xs font-bold uppercase tracking-widest text-[#D4AF37]">
           ELITE COACHING STAFF
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          MEET OUR <span className="text-[#00D2FF]">MASTER TRAINERS</span>
+          MEET OUR <span className="text-[#D4AF37]">MASTER TRAINERS</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
           Internationally certified, passionate coaches dedicated to pushing your limits safely and achieving your dream physique.
@@ -68,7 +68,7 @@ export const TrainersPage: React.FC<TrainersPageProps> = ({ onOpenJoinModal }) =
           {trainers.map((t, idx) => (
             <div
               key={idx}
-              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#00D2FF]/40 transition-all duration-300 group flex flex-col justify-between"
+              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#D4AF37]/40 transition-all duration-300 group flex flex-col justify-between"
             >
               <div className="relative h-80 overflow-hidden">
                 <img
@@ -78,17 +78,17 @@ export const TrainersPage: React.FC<TrainersPageProps> = ({ onOpenJoinModal }) =
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-transparent" />
                 
-                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/80 border border-white/20 text-[#00D2FF] text-[10px] font-bold uppercase tracking-wider backdrop-blur-md">
+                <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-black/80 border border-white/20 text-[#D4AF37] text-[10px] font-bold uppercase tracking-wider backdrop-blur-md">
                   {t.experience}
                 </span>
               </div>
 
               <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
                 <div className="space-y-2">
-                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#00D2FF] transition-colors">
+                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#D4AF37] transition-colors">
                     {t.name}
                   </h3>
-                  <p className="text-xs text-[#00D2FF] font-bold uppercase tracking-wide">
+                  <p className="text-xs text-[#D4AF37] font-bold uppercase tracking-wide">
                     {t.role}
                   </p>
                   <p className="text-xs text-zinc-400 leading-relaxed pt-1">
@@ -113,7 +113,7 @@ export const TrainersPage: React.FC<TrainersPageProps> = ({ onOpenJoinModal }) =
                     <ul className="space-y-1">
                       {t.certifications.map((c, i) => (
                         <li key={i} className="flex items-center gap-1.5 text-[11px] text-zinc-400">
-                          <ShieldCheck className="w-3.5 h-3.5 text-[#00D2FF] shrink-0" />
+                          <ShieldCheck className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />
                           <span>{c}</span>
                         </li>
                       ))}
@@ -124,7 +124,7 @@ export const TrainersPage: React.FC<TrainersPageProps> = ({ onOpenJoinModal }) =
                 <div className="pt-4">
                   <button
                     onClick={onOpenJoinModal}
-                    className="w-full py-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-[#00D2FF] hover:text-black text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2"
+                    className="w-full py-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-[#D4AF37] hover:text-black text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2"
                   >
                     <MessageSquare className="w-4 h-4" />
                     <span>Book Session With {t.name.split(' ')[0]}</span>

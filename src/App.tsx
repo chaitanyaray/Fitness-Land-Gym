@@ -38,7 +38,7 @@ export function App() {
   const handleCloseJoinModal = () => setIsJoinModalOpen(false);
 
   return (
-    <div className="min-h-screen bg-[#0A0A0A] text-slate-100 flex flex-col font-sans selection:bg-[#00D2FF] selection:text-black">
+    <div className="min-h-screen bg-[#0A0A0A] text-slate-100 flex flex-col font-sans selection:bg-[#D4AF37] selection:text-black">
       <ScrollToTopOnNavigate />
 
       {/* Navigation Header */}
