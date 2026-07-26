@@ -6,7 +6,7 @@ export const NotFoundPage: React.FC = () => {
   return (
     <div className="min-h-[80vh] flex items-center justify-center pt-24 pb-16 px-4">
       <div className="glass-card p-10 md:p-16 rounded-3xl border border-white/10 text-center space-y-6 max-w-xl mx-auto shadow-2xl relative overflow-hidden">
-        <div className="w-20 h-20 rounded-2xl bg-[#FF5E36]/10 border border-[#FF5E36]/30 text-[#FF5E36] flex items-center justify-center mx-auto shadow-[0_0_25px_rgba(255, 94, 54,0.25)]">
+        <div className="w-20 h-20 rounded-2xl bg-[#00F5D4]/10 border border-[#00F5D4]/30 text-[#00F5D4] flex items-center justify-center mx-auto shadow-[0_0_25px_rgba(0, 245, 212,0.25)]">
           <Dumbbell className="w-10 h-10 stroke-[2.5]" />
         </div>
 
@@ -16,7 +16,7 @@ export const NotFoundPage: React.FC = () => {
             404 PAGE NOT FOUND
           </span>
           <h1 className="text-4xl sm:text-6xl font-black font-heading uppercase text-white tracking-tight">
-            OUT OF <span className="text-[#FF5E36]">BOUNDS</span>
+            OUT OF <span className="text-[#00F5D4]">BOUNDS</span>
           </h1>
           <p className="text-sm text-zinc-400 max-w-sm mx-auto leading-relaxed">
             The page you are looking for has been moved or doesn't exist. Get back in the zone and return to the main studio.
@@ -25,7 +25,7 @@ export const NotFoundPage: React.FC = () => {
 
         <Link
           to="/"
-          className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#FF5E36] hover:bg-[#FF7F5E] text-black font-black text-xs uppercase tracking-wider shadow-[0_0_20px_rgba(255, 94, 54,0.3)] transition-all"
+          className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#00F5D4] hover:bg-[#00E5FF] text-black font-black text-xs uppercase tracking-wider shadow-[0_0_20px_rgba(0, 245, 212,0.3)] transition-all"
         >
           <span>RETURN TO HOME</span>
           <ArrowRight className="w-4 h-4 stroke-[3]" />
