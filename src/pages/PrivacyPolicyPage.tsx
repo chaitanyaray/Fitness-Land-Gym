@@ -5,25 +5,25 @@ import { Link } from 'react-router-dom';
 export const PrivacyPolicyPage: React.FC = () => {
   return (
     <div className="pt-28 pb-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold text-[#A855F7] uppercase tracking-wider">
+      <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold text-[#FF5E36] uppercase tracking-wider">
         <ArrowLeft className="w-4 h-4" />
         <span>Back To Home</span>
       </Link>
 
       <div className="space-y-3">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-[#A855F7] text-xs font-semibold uppercase">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-[#FF5E36] text-xs font-semibold uppercase">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>LEGAL DOCUMENTATION</span>
         </div>
         <h1 className="text-4xl font-black font-heading uppercase text-white">PRIVACY POLICY</h1>
-        <p className="text-xs text-zinc-500">Last updated: January 2026 • UR Fitness, Telangana</p>
+        <p className="text-xs text-zinc-500">Last updated: January 2026 • Body Garage Gym, Telangana</p>
       </div>
 
       <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-6 text-sm text-zinc-300 leading-relaxed">
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-white uppercase font-heading">1. Information Collection</h2>
           <p>
-            UR Fitness collects personal information provided by members during registration, free trial bookings, and inquiry submissions. This includes your name, phone number, email address, physical address, and basic health metrics provided during BMI calculations or trainer assessments.
+            Body Garage Gym collects personal information provided by members during registration, free trial bookings, and inquiry submissions. This includes your name, phone number, email address, physical address, and basic health metrics provided during BMI calculations or trainer assessments.
           </p>
         </section>
 
@@ -37,14 +37,14 @@ export const PrivacyPolicyPage: React.FC = () => {
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-white uppercase font-heading">3. Data Security & Rights</h2>
           <p>
-            We implement industry-standard administrative and technical safeguards to protect your personal data. Members may request updates or deletion of their contact information at any time by contacting our front desk at 08712300333.
+            We implement industry-standard administrative and technical safeguards to protect your personal data. Members may request updates or deletion of their contact information at any time by contacting our front desk at 09515184712.
           </p>
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-bold text-white uppercase font-heading">4. Contacting UR Fitness</h2>
+          <h2 className="text-lg font-bold text-white uppercase font-heading">4. Contacting Body Garage Gym</h2>
           <p>
-            If you have questions regarding this Privacy Policy, please visit us at Srinivasa Nagar W, Srinivasa Nagar West, Yella Reddy Guda, Hyderabad, Telangana 500038, or call +91 08712300333.
+            If you have questions regarding this Privacy Policy, please visit us at 7-8, near Old Airport Road, Ferozguda, Balanagar, Hyderabad, Telangana 500011, or call +91 09515184712.
           </p>
         </section>
       </div>
