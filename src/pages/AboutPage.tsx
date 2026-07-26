@@ -60,14 +60,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
       
       {/* Header Banner */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/30 text-xs font-bold uppercase tracking-widest text-[#D4AF37]">
-          ABOUT The Gym by Johnson
+        <span className="inline-block px-4 py-1 rounded-full bg-[#FF2A5F]/10 border border-[#FF2A5F]/30 text-xs font-bold uppercase tracking-widest text-[#FF2A5F]">
+          ABOUT The Force Gym
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          THE APEX OF <span className="text-[#D4AF37]">LUXURY FITNESS</span>
+          THE APEX OF <span className="text-[#FF2A5F]">LUXURY FITNESS</span>
         </h1>
         <p className="text-zinc-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-          Located in 6, Old Airport Rd, Ashok Nagar, Gautam Nagar, Balanagar, Hyderabad, Telangana 500042, The Gym by Johnson is engineered for individuals who demand raw energy, elite equipment, and transformative results.
+          Located in H.No-8-3-191/147/11/1 B-7, 4th Floor, Mallareddy Heights, Srinivasa Nagar Colony, Madhura Nagar, Hyderabad, Telangana 500038, The Force Gym is engineered for individuals who demand raw energy, elite equipment, and transformative results.
         </p>
       </section>
 
@@ -77,10 +77,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
           
           <div className="lg:col-span-6 space-y-6">
             <h2 className="text-3xl sm:text-4xl font-black font-heading uppercase text-white leading-tight">
-              REDEFINING GYM CULTURE IN <span className="text-[#D4AF37]">Telangana</span>
+              REDEFINING GYM CULTURE IN <span className="text-[#FF2A5F]">Telangana</span>
             </h2>
             <p className="text-zinc-300 text-base leading-relaxed">
-              The Gym by Johnson was built with a single ambition: to craft an environment where high motivation meets state-of-the-art training methodology. We discarded generic gym templates to deliver a dark-luxury aesthetic optimized for focus and power.
+              The Force Gym was built with a single ambition: to craft an environment where high motivation meets state-of-the-art training methodology. We discarded generic gym templates to deliver a dark-luxury aesthetic optimized for focus and power.
             </p>
             <p className="text-zinc-400 text-sm leading-relaxed">
               Whether your objective is dropping body fat, building dense muscular physique, increasing powerlifting totals, or improving cardiovascular stamina, our elite coaches guide every rep with scientific precision.
@@ -88,11 +88,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
 
             <div className="grid grid-cols-2 gap-4 pt-4">
               <div className="p-4 rounded-2xl bg-zinc-900 border border-zinc-800">
-                <span className="text-3xl font-black text-[#D4AF37] font-heading">100%</span>
+                <span className="text-3xl font-black text-[#FF2A5F] font-heading">100%</span>
                 <p className="text-xs text-zinc-400 font-semibold uppercase mt-1">Dedicated Support</p>
               </div>
               <div className="p-4 rounded-2xl bg-zinc-900 border border-zinc-800">
-                <span className="text-3xl font-black text-[#D4AF37] font-heading">5,000+</span>
+                <span className="text-3xl font-black text-[#FF2A5F] font-heading">5,000+</span>
                 <p className="text-xs text-zinc-400 font-semibold uppercase mt-1">Sq Ft Premium Space</p>
               </div>
             </div>
@@ -102,7 +102,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
             <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
               <img
                 src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=80"
-                alt="The Gym by Johnson Atmosphere"
+                alt="The Force Gym Atmosphere"
                 className="w-full h-[450px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
@@ -110,7 +110,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
 
             {/* Overlay Glass Card */}
             <div className="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl border border-white/20 hidden sm:flex items-center gap-4 max-w-xs shadow-2xl">
-              <div className="w-12 h-12 rounded-xl bg-[#D4AF37] text-black font-extrabold flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-[#FF2A5F] text-black font-extrabold flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-7 h-7" />
               </div>
               <div>
@@ -128,7 +128,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           
           <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-4 relative overflow-hidden">
-            <div className="w-12 h-12 rounded-xl bg-zinc-900 text-[#D4AF37] border border-zinc-800 flex items-center justify-center">
+            <div className="w-12 h-12 rounded-xl bg-zinc-900 text-[#FF2A5F] border border-zinc-800 flex items-center justify-center">
               <Target className="w-6 h-6" />
             </div>
             <h3 className="text-2xl font-black font-heading uppercase text-white">OUR MISSION</h3>
@@ -138,7 +138,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
           </div>
 
           <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-4 relative overflow-hidden">
-            <div className="w-12 h-12 rounded-xl bg-zinc-900 text-[#D4AF37] border border-zinc-800 flex items-center justify-center">
+            <div className="w-12 h-12 rounded-xl bg-zinc-900 text-[#FF2A5F] border border-zinc-800 flex items-center justify-center">
               <Eye className="w-6 h-6" />
             </div>
             <h3 className="text-2xl font-black font-heading uppercase text-white">OUR VISION</h3>
@@ -153,11 +153,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
       {/* Why Choose Us Grid */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
-          <span className="text-xs font-black uppercase tracking-widest text-[#D4AF37]">
+          <span className="text-xs font-black uppercase tracking-widest text-[#FF2A5F]">
             EXPERIENCE DIFFERENCE
           </span>
           <h2 className="text-4xl sm:text-5xl font-black font-heading uppercase text-white tracking-tight">
-            WHY The Gym by Johnson STANDS <span className="text-[#D4AF37]">APART</span>
+            WHY The Force Gym STANDS <span className="text-[#FF2A5F]">APART</span>
           </h2>
         </div>
 
@@ -165,8 +165,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
           {features.map((f, i) => {
             const Icon = f.icon;
             return (
-              <div key={i} className="glass-card p-6 rounded-2xl border border-white/10 space-y-3 hover:border-[#D4AF37]/40 transition-colors">
-                <div className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 text-[#D4AF37] flex items-center justify-center">
+              <div key={i} className="glass-card p-6 rounded-2xl border border-white/10 space-y-3 hover:border-[#FF2A5F]/40 transition-colors">
+                <div className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 text-[#FF2A5F] flex items-center justify-center">
                   <Icon className="w-5 h-5" />
                 </div>
                 <h4 className="text-lg font-bold font-heading text-white">{f.title}</h4>
@@ -181,14 +181,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenJoinModal }) => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-card rounded-3xl p-10 text-center space-y-6 border border-white/10">
           <h2 className="text-3xl sm:text-4xl font-black font-heading uppercase text-white">
-            READY TO TRAIN AT <span className="text-[#D4AF37]">The Gym by Johnson?</span>
+            READY TO TRAIN AT <span className="text-[#FF2A5F]">The Force Gym?</span>
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl mx-auto">
-            Book your free trial session or drop by our studio in Balanagar today.
+            Book your free trial session or drop by our studio in Madhura Nagar today.
           </p>
           <button
             onClick={onOpenJoinModal}
-            className="px-8 py-4 rounded-full bg-[#D4AF37] hover:bg-[#F7D070] text-black font-black text-xs uppercase tracking-wider shadow-lg transition-all"
+            className="px-8 py-4 rounded-full bg-[#FF2A5F] hover:bg-[#FF5E85] text-black font-black text-xs uppercase tracking-wider shadow-lg transition-all"
           >
             CLAIM YOUR FREE PASS NOW
           </button>
