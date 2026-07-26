@@ -21,7 +21,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Lost 14 kg & Built Muscle',
     duration: '4 Months',
-    quote: "Sunny's S10 Kaio Ken Fitness transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.",
+    quote: "ANVI FITNESS transformed my life! The dark luxury atmosphere and dedicated coaching kept me consistent. The steam bath post workout is pure gold.",
     image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -31,7 +31,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Dropped 8% Body Fat',
     duration: '3 Months',
-    quote: "As a woman, finding a high-end gym in Sanjeeva Reddy Nagar with knowledgeable trainers and safe hygienic facilities was crucial. Sunny's S10 Kaio Ken Fitness exceeded all my expectations!",
+    quote: "As a woman, finding a high-end gym in Madhapur with knowledgeable trainers and safe hygienic facilities was crucial. ANVI FITNESS exceeded all my expectations!",
     image: 'https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=800&q=80',
   },
   {
@@ -51,7 +51,7 @@ const testimonialsData: Testimonial[] = [
     rating: 5,
     result: 'Improved Stamina & Posture',
     duration: '5 Months',
-    quote: 'With long hospital hours, the flexible timings (6:00 AM - 11:00 AM & 5:00 PM - 10:00 PM) allow me to never miss a session. Highly recommended for busy professionals!',
+    quote: 'With long hospital hours, the flexible timings (5:00 AM - 10:30 PM) allow me to never miss a session. Highly recommended for busy professionals!',
     image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
   },
 ];
@@ -73,14 +73,14 @@ export const TestimonialsPage: React.FC = () => {
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#FF2A5F]/10 border border-[#FF2A5F]/30 text-xs font-bold uppercase tracking-widest text-[#FF2A5F]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#00F5D4]/10 border border-[#00F5D4]/30 text-xs font-bold uppercase tracking-widest text-[#00F5D4]">
           PROVEN RESULTS
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          MEMBER <span className="text-[#FF2A5F]">SUCCESS STORIES</span>
+          MEMBER <span className="text-[#00F5D4]">SUCCESS STORIES</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
-          Real stories, real body transformations, and real feedback from our community members at Sunny's S10 Kaio Ken Fitness, 2nd Floor, K1 Pride, beside New Government hospital, Sanjeeva Reddy Nagar, Hyderabad, Telangana 500038.
+          Real stories, real body transformations, and real feedback from our community members at ANVI FITNESS, 1st & 2nd floor, Survey of India Society, 337, landmark Harsha Clinic, Ayyappa Society, Chanda Naik Nagar, Madhapur, Khanammet, Hyderabad, Telangana 500081.
         </p>
       </section>
 
@@ -100,21 +100,21 @@ export const TestimonialsPage: React.FC = () => {
             >
               {/* Member Image */}
               <div className="md:col-span-5 relative">
-                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#FF2A5F] shadow-[0_0_25px_rgba(255, 42, 95,0.3)]">
+                <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto rounded-3xl overflow-hidden border-2 border-[#00F5D4] shadow-[0_0_25px_rgba(0, 245, 212,0.3)]">
                   <img
                     src={current.image}
                     alt={current.name}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#FF2A5F] text-[#FF2A5F] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
+                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-black border border-[#00F5D4] text-[#00F5D4] text-xs font-black uppercase tracking-wider whitespace-nowrap shadow-lg">
                   {current.result}
                 </span>
               </div>
 
               {/* Member Content */}
               <div className="md:col-span-7 space-y-4 text-center md:text-left">
-                <div className="flex items-center justify-center md:justify-start gap-1 text-[#FF2A5F]">
+                <div className="flex items-center justify-center md:justify-start gap-1 text-[#00F5D4]">
                   {[...Array(current.rating)].map((_, i) => (
                     <Star key={i} className="w-5 h-5 fill-current" />
                   ))}
@@ -142,7 +142,7 @@ export const TestimonialsPage: React.FC = () => {
                   key={i}
                   onClick={() => setActiveIndex(i)}
                   className={`w-3 h-3 rounded-full transition-all ${
-                    activeIndex === i ? 'bg-[#FF2A5F] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
+                    activeIndex === i ? 'bg-[#00F5D4] w-8' : 'bg-zinc-800 hover:bg-zinc-700'
                   }`}
                   aria-label={`Slide ${i + 1}`}
                 />
@@ -152,14 +152,14 @@ export const TestimonialsPage: React.FC = () => {
             <div className="flex gap-2">
               <button
                 onClick={() => setActiveIndex((activeIndex - 1 + testimonialsData.length) % testimonialsData.length)}
-                className="p-2.5 rounded-xl bg-zinc-900 text-zinc-300 hover:text-white hover:bg-zinc-800 border border-zinc-800"
+                className="p-2.5 rounded-xl bg-zinc-900 text-zinc-300 hover:text-black hover:bg-zinc-800 border border-zinc-800"
                 aria-label="Previous Testimonial"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
               <button
                 onClick={() => setActiveIndex((activeIndex + 1) % testimonialsData.length)}
-                className="p-2.5 rounded-xl bg-zinc-900 text-zinc-300 hover:text-white hover:bg-zinc-800 border border-zinc-800"
+                className="p-2.5 rounded-xl bg-zinc-900 text-zinc-300 hover:text-black hover:bg-zinc-800 border border-zinc-800"
                 aria-label="Next Testimonial"
               >
                 <ChevronRight className="w-5 h-5" />
@@ -176,19 +176,19 @@ export const TestimonialsPage: React.FC = () => {
           {testimonialsData.map((t) => (
             <div key={t.id} className="glass-card p-6 rounded-2xl border border-white/10 space-y-4">
               <div className="flex items-center gap-4">
-                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#FF2A5F]" />
+                <img src={t.image} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-[#00F5D4]" />
                 <div>
                   <h4 className="text-white font-bold font-heading text-sm">{t.name}</h4>
                   <p className="text-xs text-zinc-400">{t.role}</p>
                 </div>
-                <div className="ml-auto flex text-[#FF2A5F]">
+                <div className="ml-auto flex text-[#00F5D4]">
                   {[...Array(t.rating)].map((_, i) => (
                     <Star key={i} className="w-3.5 h-3.5 fill-current" />
                   ))}
                 </div>
               </div>
               <p className="text-xs text-zinc-300 italic">"{t.quote}"</p>
-              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#FF2A5F] text-[10px] font-bold uppercase">
+              <div className="inline-block px-3 py-1 rounded-full bg-zinc-900 text-[#00F5D4] text-[10px] font-bold uppercase">
                 Result: {t.result}
               </div>
             </div>
