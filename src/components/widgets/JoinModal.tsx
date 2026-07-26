@@ -30,7 +30,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
       particleCount: 100,
       spread: 70,
       origin: { y: 0.6 },
-      colors: ['#FF5E36', '#FFFFFF', '#FF5E36'],
+      colors: ['#CCFF00', '#FFFFFF', '#CCFF00'],
     });
   };
 
@@ -69,12 +69,12 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
           className="relative w-full max-w-lg bg-zinc-950 rounded-3xl border border-white/10 p-6 md:p-8 shadow-2xl z-10 text-white overflow-hidden"
         >
           {/* Top Neon Glow */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#FF5E36] to-transparent" />
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#CCFF00] to-transparent" />
 
           {/* Close Button */}
           <button
             onClick={resetAndClose}
-            className="absolute top-5 right-5 p-2 rounded-xl bg-zinc-900 text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors"
+            className="absolute top-5 right-5 p-2 rounded-xl bg-zinc-900 text-zinc-400 hover:text-black hover:bg-zinc-800 transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
@@ -82,14 +82,14 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
           {!isSubmitted ? (
             <div className="space-y-6">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FF5E36]/10 border border-[#FF5E36]/30 flex items-center justify-center text-[#FF5E36]">
+                <div className="w-10 h-10 rounded-xl bg-[#CCFF00]/10 border border-[#CCFF00]/30 flex items-center justify-center text-[#CCFF00]">
                   <Dumbbell className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="text-2xl font-black font-heading uppercase text-white tracking-tight">
-                    BOOK YOUR <span className="text-[#FF5E36]">FREE TRIAL</span>
+                    BOOK YOUR <span className="text-[#CCFF00]">FREE TRIAL</span>
                   </h3>
-                  <p className="text-xs text-zinc-400">Experience Body Garage Gym in Balanagar for free.</p>
+                  <p className="text-xs text-zinc-400">Experience MASTER GYM Health and Fitness Center in Quthbullapur for free.</p>
                 </div>
               </div>
 
@@ -104,7 +104,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                     placeholder="Enter your name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5E36] text-sm"
+                    className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#CCFF00] text-sm"
                   />
                 </div>
 
@@ -122,7 +122,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                       placeholder="10-digit mobile number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '').slice(0, 10) })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5E36] text-sm"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#CCFF00] text-sm"
                     />
                   </div>
 
@@ -136,7 +136,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                       placeholder="you@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5E36] text-sm"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#CCFF00] text-sm"
                     />
                   </div>
                 </div>
@@ -149,7 +149,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                     <select
                       value={formData.program}
                       onChange={(e) => setFormData({ ...formData, program: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white focus:outline-none focus:border-[#FF5E36] text-xs font-semibold"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white focus:outline-none focus:border-[#CCFF00] text-xs font-semibold"
                     >
                       <option value="Strength Training">Strength Training</option>
                       <option value="Weight Loss & Fat Burn">Weight Loss</option>
@@ -167,7 +167,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                     <select
                       value={formData.slot}
                       onChange={(e) => setFormData({ ...formData, slot: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white focus:outline-none focus:border-[#FF5E36] text-xs font-semibold"
+                      className="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-white focus:outline-none focus:border-[#CCFF00] text-xs font-semibold"
                     >
                       <option value="Morning (6 AM - 10 AM)">Morning (6 AM - 10 AM)</option>
                       <option value="Afternoon (11 AM - 3 PM)">Afternoon (11 AM - 3 PM)</option>
@@ -185,13 +185,13 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
                     placeholder="e.g. Lose 5kg in 2 months, build bench press, or rehab injury..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#FF5E36] text-sm resize-none"
+                    className="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-white placeholder-zinc-500 focus:outline-none focus:border-[#CCFF00] text-sm resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 rounded-xl bg-[#FF5E36] hover:bg-[#FF7F5E] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255, 94, 54,0.3)] transition-all"
+                  className="w-full py-4 rounded-xl bg-[#CCFF00] hover:bg-[#D8FF33] text-black font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(204, 255, 0,0.3)] transition-all"
                 >
                   <Send className="w-4 h-4 fill-current" />
                   <span>CLAIM FREE SESSION PASS</span>
@@ -200,26 +200,26 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
             </div>
           ) : (
             <div className="py-8 text-center space-y-6">
-              <div className="w-16 h-16 rounded-full bg-[#FF5E36]/20 border border-[#FF5E36] flex items-center justify-center mx-auto text-[#FF5E36] animate-bounce">
+              <div className="w-16 h-16 rounded-full bg-[#CCFF00]/20 border border-[#CCFF00] flex items-center justify-center mx-auto text-[#CCFF00] animate-bounce">
                 <CheckCircle className="w-8 h-8" />
               </div>
 
               <div>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FF5E36]/20 text-[#FF5E36] text-xs font-bold mb-2">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#CCFF00]/20 text-[#CCFF00] text-xs font-bold mb-2">
                   <Sparkles className="w-3.5 h-3.5" />
                   Pass Reserved Successfully!
                 </span>
                 <h3 className="text-2xl font-black font-heading uppercase text-white">
-                  WELCOME TO Body Garage Gym FAMILY
+                  WELCOME TO MASTER GYM Health and Fitness Center FAMILY
                 </h3>
                 <p className="text-sm text-zinc-400 mt-2 max-w-sm mx-auto leading-relaxed">
-                  Thank you, <strong className="text-white">{formData.name}</strong>! Our master fitness coach will contact you shortly at <strong className="text-[#FF5E36]">{formData.phone}</strong> or <strong className="text-[#FF5E36]">{formData.email}</strong> to confirm your slot.
+                  Thank you, <strong className="text-white">{formData.name}</strong>! Our master fitness coach will contact you shortly at <strong className="text-[#CCFF00]">{formData.phone}</strong> or <strong className="text-[#CCFF00]">{formData.email}</strong> to confirm your slot.
                 </p>
               </div>
 
               <div className="pt-4 flex flex-col sm:flex-row gap-3">
                 <a
-                  href={`https://wa.me/919515184712?text=Hi%20The%20Force%20Gym,%20I%20just%20booked%20a%20free%20trial%20for%20${encodeURIComponent(formData.name)}.`}
+                  href={`https://wa.me/917993806093?text=Hi%20The%20Force%20Gym,%20I%20just%20booked%20a%20free%20trial%20for%20${encodeURIComponent(formData.name)}.`}
                   target="_blank"
                   rel="noreferrer"
                   className="flex-1 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2"
@@ -230,7 +230,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose }) => {
 
                 <button
                   onClick={resetAndClose}
-                  className="flex-1 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white font-bold text-xs uppercase tracking-wider"
+                  className="flex-1 py-3 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-black font-bold text-xs uppercase tracking-wider"
                 >
                   Done
                 </button>

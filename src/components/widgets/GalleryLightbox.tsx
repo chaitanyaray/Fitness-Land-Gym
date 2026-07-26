@@ -45,7 +45,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
         {/* Top Controls */}
         <div className="absolute top-6 left-6 right-6 flex items-center justify-between z-20 text-white">
           <div className="flex items-center gap-3">
-            <span className="px-3 py-1 rounded-full bg-[#FF5E36] text-white font-extrabold text-xs uppercase tracking-wider">
+            <span className="px-3 py-1 rounded-full bg-[#CCFF00] text-black font-extrabold text-xs uppercase tracking-wider">
               {currentItem.category}
             </span>
             <span className="text-xs text-zinc-400 font-medium hidden sm:inline">
@@ -55,7 +55,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
 
           <button
             onClick={onClose}
-            className="p-3 rounded-full bg-zinc-900/80 text-zinc-300 hover:text-white hover:bg-zinc-800 border border-white/10 transition-colors"
+            className="p-3 rounded-full bg-zinc-900/80 text-zinc-300 hover:text-black hover:bg-zinc-800 border border-white/10 transition-colors"
             aria-label="Close Lightbox"
           >
             <X className="w-6 h-6" />
@@ -65,7 +65,7 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
         {/* Previous Button */}
         <button
           onClick={() => onNavigate((currentIndex - 1 + items.length) % items.length)}
-          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-zinc-900/80 text-white hover:bg-[#FF5E36] hover:text-white border border-white/10 transition-all duration-300 transform hover:scale-110"
+          className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-zinc-900/80 text-white hover:bg-[#CCFF00] hover:text-black border border-white/10 transition-all duration-300 transform hover:scale-110"
           aria-label="Previous Image"
         >
           <ChevronLeft className="w-6 h-6 stroke-[3]" />
@@ -88,14 +88,14 @@ export const GalleryLightbox: React.FC<GalleryLightboxProps> = ({
 
           <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/90 via-black/60 to-transparent text-white">
             <h4 className="text-xl font-bold font-heading">{currentItem.title}</h4>
-            <p className="text-xs text-zinc-400 mt-1">Body Garage Gym • Telangana</p>
+            <p className="text-xs text-zinc-400 mt-1">MASTER GYM Health and Fitness Center • Telangana</p>
           </div>
         </motion.div>
 
         {/* Next Button */}
         <button
           onClick={() => onNavigate((currentIndex + 1) % items.length)}
-          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-zinc-900/80 text-white hover:bg-[#FF5E36] hover:text-white border border-white/10 transition-all duration-300 transform hover:scale-110"
+          className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-zinc-900/80 text-white hover:bg-[#CCFF00] hover:text-black border border-white/10 transition-all duration-300 transform hover:scale-110"
           aria-label="Next Image"
         >
           <ChevronRight className="w-6 h-6 stroke-[3]" />
