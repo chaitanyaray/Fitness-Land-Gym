@@ -35,7 +35,7 @@ export const FloatingActions: React.FC = () => {
       
       {/* WhatsApp Button */}
       <motion.a
-        href="https://wa.me/919666221444?text=Hi%20The%20Force%20Gym!%20I%20want%20to%20know%20more%20about%20memberships%20and%20free%20trials."
+        href="https://wa.me/919908868954?text=Hi%20The%20Force%20Gym!%20I%20want%20to%20know%20more%20about%20memberships%20and%20free%20trials."
         target="_blank"
         rel="noreferrer"
         whileHover={{ scale: 1.1, y: -2 }}
@@ -51,15 +51,15 @@ export const FloatingActions: React.FC = () => {
 
       {/* Direct Call Button */}
       <motion.a
-        href="tel:09666221444"
+        href="tel:09908868954"
         whileHover={{ scale: 1.1, y: -2 }}
         whileTap={{ scale: 0.95 }}
-        className="w-13 h-13 rounded-full bg-zinc-900 hover:bg-zinc-800 text-[#00F5D4] border border-[#00F5D4]/40 flex items-center justify-center shadow-[0_0_20px_rgba(0, 245, 212,0.3)] group relative transition-all duration-300"
-        aria-label="Call Healthzone Gym"
+        className="w-13 h-13 rounded-full bg-zinc-900 hover:bg-zinc-800 text-[#FF2A5F] border border-[#FF2A5F]/40 flex items-center justify-center shadow-[0_0_20px_rgba(255, 42, 95,0.3)] group relative transition-all duration-300"
+        aria-label="Call Sunny's S10 Kaio Ken Fitness"
       >
         <Phone className="w-6 h-6" />
         <span className="absolute right-15 px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-700 text-white text-xs font-semibold whitespace-nowrap opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity shadow-lg">
-          Call 09666221444
+          Call 09908868954
         </span>
       </motion.a>
 
@@ -71,7 +71,7 @@ export const FloatingActions: React.FC = () => {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.5 }}
             onClick={scrollToTop}
-            className="w-13 h-13 rounded-full bg-zinc-950/90 text-white border border-white/10 flex items-center justify-center relative shadow-2xl hover:border-[#00F5D4] transition-colors group"
+            className="w-13 h-13 rounded-full bg-zinc-950/90 text-white border border-white/10 flex items-center justify-center relative shadow-2xl hover:border-[#FF2A5F] transition-colors group"
             aria-label="Scroll to top"
           >
             {/* SVG Radial Progress Bar */}
@@ -89,7 +89,7 @@ export const FloatingActions: React.FC = () => {
                 cx="24"
                 cy="24"
                 r="22"
-                stroke="#00F5D4"
+                stroke="#FF2A5F"
                 strokeWidth="2.5"
                 strokeDasharray={2 * Math.PI * 22}
                 strokeDashoffset={2 * Math.PI * 22 - (scrollProgress / 100) * 2 * Math.PI * 22}
@@ -98,7 +98,7 @@ export const FloatingActions: React.FC = () => {
                 className="transition-all duration-150"
               />
             </svg>
-            <ArrowUp className="w-5 h-5 text-white group-hover:text-[#00F5D4] transition-colors z-10" />
+            <ArrowUp className="w-5 h-5 text-white group-hover:text-[#FF2A5F] transition-colors z-10" />
           </motion.button>
         )}
       </AnimatePresence>
