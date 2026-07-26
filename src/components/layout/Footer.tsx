@@ -15,12 +15,12 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-6">
             <Link to="/" className="flex items-center group">
               <span className="text-2xl font-black tracking-wider text-white font-heading uppercase leading-none hover:scale-105 transition-transform duration-300">
-                MASTER <span className="text-[#CCFF00]">GYM</span>
+                HEALTHZONE <span className="text-[#00F5D4]">GYM</span>
               </span>
             </Link>
 
             <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
-              Quthbullapur's ultimate dark luxury fitness destination. Crafted for champions seeking elite strength training, high-intensity workouts, recovery, and peak physical transformation.
+              Moosapet's ultimate dark luxury fitness destination. Crafted for champions seeking elite strength training, high-intensity workouts, recovery, and peak physical transformation.
             </p>
 
             <div className="flex items-center gap-3">
@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#CCFF00] hover:border-[#CCFF00]/50 hover:bg-zinc-800 transition-all duration-300"
+                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#00F5D4] hover:border-[#00F5D4]/50 hover:bg-zinc-800 transition-all duration-300"
                 aria-label="Instagram"
               >
                 <InstagramIcon className="w-5 h-5" />
@@ -37,7 +37,7 @@ export const Footer: React.FC = () => {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#CCFF00] hover:border-[#CCFF00]/50 hover:bg-zinc-800 transition-all duration-300"
+                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#00F5D4] hover:border-[#00F5D4]/50 hover:bg-zinc-800 transition-all duration-300"
                 aria-label="Facebook"
               >
                 <FacebookIcon className="w-5 h-5" />
@@ -46,7 +46,7 @@ export const Footer: React.FC = () => {
                 href="https://youtube.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#CCFF00] hover:border-[#CCFF00]/50 hover:bg-zinc-800 transition-all duration-300"
+                className="w-10 h-10 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-400 hover:text-[#00F5D4] hover:border-[#00F5D4]/50 hover:bg-zinc-800 transition-all duration-300"
                 aria-label="Youtube"
               >
                 <YoutubeIcon className="w-5 h-5" />
@@ -54,120 +54,120 @@ export const Footer: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-2 text-xs text-zinc-500 font-medium">
-              <ShieldCheck className="w-4 h-4 text-[#CCFF00]" />
+              <ShieldCheck className="w-4 h-4 text-[#00F5D4]" />
               <span>Certified Trainers • Premium Facilities • Steam Bath Recovery</span>
             </div>
           </div>
 
           {/* Col 2: Quick Navigation */}
           <div>
-            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#CCFF00] pl-3">
+            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#00F5D4] pl-3">
               Quick Links
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link to="/" className="hover:text-[#CCFF00] transition-colors">Home</Link>
+                <Link to="/" className="hover:text-[#00F5D4] transition-colors">Home</Link>
               </li>
               <li>
-                <Link to="/about" className="hover:text-[#CCFF00] transition-colors">About Us</Link>
+                <Link to="/about" className="hover:text-[#00F5D4] transition-colors">About Us</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Fitness Programs</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Fitness Programs</Link>
               </li>
               <li>
-                <Link to="/membership" className="hover:text-[#CCFF00] transition-colors">Membership Plans</Link>
+                <Link to="/membership" className="hover:text-[#00F5D4] transition-colors">Membership Plans</Link>
               </li>
               <li>
-                <Link to="/gallery" className="hover:text-[#CCFF00] transition-colors">Studio Gallery</Link>
+                <Link to="/gallery" className="hover:text-[#00F5D4] transition-colors">Studio Gallery</Link>
               </li>
               <li>
-                <Link to="/trainers" className="hover:text-[#CCFF00] transition-colors">Certified Trainers</Link>
+                <Link to="/trainers" className="hover:text-[#00F5D4] transition-colors">Certified Trainers</Link>
               </li>
               <li>
-                <Link to="/testimonials" className="hover:text-[#CCFF00] transition-colors">Success Stories</Link>
+                <Link to="/testimonials" className="hover:text-[#00F5D4] transition-colors">Success Stories</Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-[#CCFF00] transition-colors">Contact Us</Link>
+                <Link to="/contact" className="hover:text-[#00F5D4] transition-colors">Contact Us</Link>
               </li>
             </ul>
           </div>
 
           {/* Col 3: Programs */}
           <div>
-            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#CCFF00] pl-3">
+            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#00F5D4] pl-3">
               Programs
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Strength Training</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Strength Training</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Weight Loss & Fat Burn</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Weight Loss & Fat Burn</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">CrossFit & Functional</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">CrossFit & Functional</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Powerlifting & Muscle</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Powerlifting & Muscle</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Personal Coaching</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Personal Coaching</Link>
               </li>
               <li>
-                <Link to="/programs" className="hover:text-[#CCFF00] transition-colors">Steam Bath & Wellness</Link>
+                <Link to="/programs" className="hover:text-[#00F5D4] transition-colors">Steam Bath & Wellness</Link>
               </li>
             </ul>
           </div>
 
           {/* Col 4: Reach Us */}
           <div>
-            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#CCFF00] pl-3">
+            <h3 className="text-white font-heading font-bold uppercase tracking-wider text-sm mb-4 border-l-2 border-[#00F5D4] pl-3">
               Contact Info
             </h3>
             <div className="space-y-3.5 text-sm">
               <a
-                href="https://maps.google.com/?q=MASTER+GYM+Health+and+Fitness+Center,+Papiah+Yadav+Nagar,+IDPL+Colony,+Quthbullapur,+Hyderabad,+Telangana+500037"
+                href="https://maps.google.com/?q=Healthzone+Gym,+Moosapet,+Hyderabad,+Telangana+500018"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-start gap-3 hover:text-black transition-colors group"
               >
-                <MapPin className="w-5 h-5 text-[#CCFF00] shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
+                <MapPin className="w-5 h-5 text-[#00F5D4] shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
                 <span className="leading-tight">
-                  Papiah Yadav Nagar, near Rainbow school and college, IDPL, IDPL Colony, Quthbullapur, Hyderabad, Telangana 500037
+                  4th floor, Prajana Elite, Plot.No.374/375, Anjaneya Nagar Main Rd, near jawed habib, Anjaneya Nagar, AGI Colony, Moosapet, Hyderabad, Telangana 500018
                 </span>
               </a>
 
               <a
-                href="tel:07993806093"
+                href="tel:09666221444"
                 className="flex items-center gap-3 hover:text-black transition-colors group"
               >
-                <Phone className="w-4 h-4 text-[#CCFF00] shrink-0 group-hover:scale-110 transition-transform" />
-                <span>07993806093</span>
+                <Phone className="w-4 h-4 text-[#00F5D4] shrink-0 group-hover:scale-110 transition-transform" />
+                <span>09666221444</span>
               </a>
 
               <a
-                href="https://wa.me/917993806093"
+                href="https://wa.me/919666221444"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-3 hover:text-black transition-colors group"
               >
-                <MessageSquare className="w-4 h-4 text-[#CCFF00] shrink-0 group-hover:scale-110 transition-transform" />
-                <span>WhatsApp: 07993806093</span>
+                <MessageSquare className="w-4 h-4 text-[#00F5D4] shrink-0 group-hover:scale-110 transition-transform" />
+                <span>WhatsApp: 09666221444</span>
               </a>
 
               <a
-                href="mailto:mastergymhyd@gmail.com"
+                href="mailto:healthzonegymhyd@gmail.com"
                 className="flex items-center gap-3 hover:text-black transition-colors group"
               >
-                <Mail className="w-4 h-4 text-[#CCFF00] shrink-0 group-hover:scale-110 transition-transform" />
-                <span>mastergymhyd@gmail.com</span>
+                <Mail className="w-4 h-4 text-[#00F5D4] shrink-0 group-hover:scale-110 transition-transform" />
+                <span>healthzonegymhyd@gmail.com</span>
               </a>
 
               <div className="flex items-start gap-3 text-xs text-zinc-400 pt-2 border-t border-zinc-800/60">
-                <Clock className="w-4 h-4 text-[#CCFF00] shrink-0 mt-0.5" />
+                <Clock className="w-4 h-4 text-[#00F5D4] shrink-0 mt-0.5" />
                 <div>
-                  <p><strong className="text-zinc-200">Mon - Sat:</strong> 5:00 AM - 11:00 AM & 4:30 PM - 10:30 PM</p>
-                  <p><strong className="text-zinc-200">Sunday:</strong> 6:00 AM - 11:00 AM</p>
+                  <p><strong className="text-zinc-200">Mon - Sat:</strong> 5:00 AM - 10:00 PM</p>
+                  <p><strong className="text-zinc-200">Sunday:</strong> 5:00 AM - 10:00 PM</p>
                 </div>
               </div>
             </div>
@@ -177,7 +177,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
-          <p>© {new Date().getFullYear()} MASTER GYM Health and Fitness Center. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Healthzone Gym. All rights reserved.</p>
 
           <div className="flex items-center gap-6">
             <Link to="/privacy" className="hover:text-zinc-300 transition-colors">Privacy Policy</Link>
