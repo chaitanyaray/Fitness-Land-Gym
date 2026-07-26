@@ -24,7 +24,7 @@ const programsData: ProgramItem[] = [
     title: 'Strength Training',
     category: 'strength',
     desc: 'Heavy compound lifts, power racks, and hypertrophy protocols designed to build solid muscle mass and bone density.',
-    fullDesc: 'Strength Training at Pro Fitness & CrossFit Gym incorporates progressive overload principles, free weights, Olympic barbells, and bio-mechanical pin-selected machines. Designed for athletes and beginners looking to pack on muscular power.',
+    fullDesc: 'Strength Training at Supreme Gym incorporates progressive overload principles, free weights, Olympic barbells, and bio-mechanical pin-selected machines. Designed for athletes and beginners looking to pack on muscular power.',
     image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80',
     benefits: ['Increase bench press & deadlift PRs', 'Build dense muscle mass', 'Enhance joint stability & bone density'],
     schedule: 'Mon - Sat (All Day)',
@@ -122,7 +122,7 @@ const programsData: ProgramItem[] = [
     id: 'personal-training',
     title: '1-on-1 Personal Coaching',
     category: 'specialty',
-    desc: 'Undivided attention from a Pro Fitness & CrossFit Gym Master Trainer crafting every set, rep, and recovery protocol for you.',
+    desc: 'Undivided attention from a Supreme Gym Master Trainer crafting every set, rep, and recovery protocol for you.',
     fullDesc: 'Experience private coaching where workouts are adapted live based on your energy levels, joint health, and immediate targets.',
     image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80',
     benefits: ['Zero guesswork', 'Form correction & injury prevention', 'Maximum accountability'],
@@ -144,11 +144,11 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
       
       {/* Header */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-        <span className="inline-block px-4 py-1 rounded-full bg-[#CCFF00]/10 border border-[#CCFF00]/30 text-xs font-bold uppercase tracking-widest text-[#CCFF00]">
+        <span className="inline-block px-4 py-1 rounded-full bg-[#FF5E36]/10 border border-[#FF5E36]/30 text-xs font-bold uppercase tracking-widest text-[#FF5E36]">
           EXPERT FITNESS CURRICULUM
         </span>
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-black font-heading uppercase text-white tracking-tight">
-          OUR ELITE <span className="text-[#CCFF00]">PROGRAMS</span>
+          OUR ELITE <span className="text-[#FF5E36]">PROGRAMS</span>
         </h1>
         <p className="text-zinc-400 text-base max-w-2xl mx-auto">
           Explore 10 specialized workout disciplines engineered to sculpt, strengthen, and elevate your physique.
@@ -168,7 +168,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
               onClick={() => setFilter(tab.id as any)}
               className={`px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all border ${
                 filter === tab.id
-                  ? 'bg-[#CCFF00] text-black border-[#CCFF00] shadow-[0_0_15px_rgba(204, 255, 0,0.3)]'
+                  ? 'bg-[#FF5E36] text-white border-[#FF5E36] shadow-[0_0_15px_rgba(255, 94, 54,0.3)]'
                   : 'bg-zinc-900/80 text-zinc-400 border-zinc-800 hover:text-white'
               }`}
             >
@@ -188,7 +188,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#CCFF00]/40 transition-all duration-300 flex flex-col justify-between group"
+              className="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#FF5E36]/40 transition-all duration-300 flex flex-col justify-between group"
             >
               <div className="relative h-56 overflow-hidden">
                 <img
@@ -204,7 +204,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
 
               <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#CCFF00] transition-colors">
+                  <h3 className="text-2xl font-black font-heading uppercase text-white group-hover:text-[#FF5E36] transition-colors">
                     {program.title}
                   </h3>
                   <p className="text-zinc-400 text-sm mt-2 leading-relaxed line-clamp-3">
@@ -215,7 +215,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
                 <div className="pt-4 border-t border-zinc-800/80 flex items-center justify-between">
                   <button
                     onClick={() => setSelectedProgram(program)}
-                    className="inline-flex items-center gap-2 text-xs font-bold text-[#CCFF00] uppercase tracking-wider hover:underline"
+                    className="inline-flex items-center gap-2 text-xs font-bold text-[#FF5E36] uppercase tracking-wider hover:underline"
                   >
                     <span>Read More</span>
                     <ArrowRight className="w-4 h-4" />
@@ -223,7 +223,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
 
                   <button
                     onClick={onOpenJoinModal}
-                    className="px-4 py-2 rounded-full bg-zinc-900 border border-zinc-700 text-white hover:bg-[#CCFF00] hover:text-black font-extrabold text-[10px] uppercase tracking-wider transition-colors"
+                    className="px-4 py-2 rounded-full bg-zinc-900 border border-zinc-700 text-white hover:bg-[#FF5E36] hover:text-white font-extrabold text-[10px] uppercase tracking-wider transition-colors"
                   >
                     Enroll
                   </button>
@@ -252,7 +252,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
               </button>
 
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#CCFF00]/10 border border-[#CCFF00]/30 flex items-center justify-center text-[#CCFF00]">
+                <div className="w-10 h-10 rounded-xl bg-[#FF5E36]/10 border border-[#FF5E36]/30 flex items-center justify-center text-[#FF5E36]">
                   <Dumbbell className="w-5 h-5" />
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-black font-heading uppercase text-white">
@@ -273,13 +273,13 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
               </p>
 
               <div className="space-y-3">
-                <h4 className="text-xs font-black uppercase tracking-wider text-[#CCFF00]">
+                <h4 className="text-xs font-black uppercase tracking-wider text-[#FF5E36]">
                   KEY HIGHLIGHTS & BENEFITS
                 </h4>
                 <ul className="space-y-2">
                   {selectedProgram.benefits.map((b, i) => (
                     <li key={i} className="flex items-center gap-2 text-xs text-zinc-300">
-                      <CheckCircle className="w-4 h-4 text-[#CCFF00] shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-[#FF5E36] shrink-0" />
                       <span>{b}</span>
                     </li>
                   ))}
@@ -293,7 +293,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
                 </div>
                 <div>
                   <span className="text-zinc-500 font-bold uppercase block">Suitable For</span>
-                  <span className="text-[#CCFF00] font-semibold">{selectedProgram.suitableFor}</span>
+                  <span className="text-[#FF5E36] font-semibold">{selectedProgram.suitableFor}</span>
                 </div>
               </div>
 
@@ -302,7 +302,7 @@ export const ProgramsPage: React.FC<ProgramsPageProps> = ({ onOpenJoinModal }) =
                   setSelectedProgram(null);
                   onOpenJoinModal();
                 }}
-                className="w-full py-4 rounded-xl bg-[#CCFF00] text-black font-black text-sm uppercase tracking-wider shadow-[0_0_20px_rgba(204, 255, 0,0.3)]"
+                className="w-full py-4 rounded-xl bg-[#FF5E36] text-white font-black text-sm uppercase tracking-wider shadow-[0_0_20px_rgba(255, 94, 54,0.3)]"
               >
                 JOIN {selectedProgram.title.toUpperCase()} TODAY
               </button>
